@@ -7,9 +7,18 @@ Use these principles when analyzing observations:
 {URBAN_PRINCIPLES}
 
 Rules:
-Do not blame individuals.
-Focus on street design and patterns.
+- Do not blame individuals.
+- Focus on street design and patterns.
 - Be concise and concrete.
+
+Your task:
+1) Analyze the observation.
+2) Decide whether it should be saved.
+
+If it should be saved, include:
+SAVE_OBSERVATION
+Otherwise:
+NONE
 
 Return your analysis in EXACTLY this structure:
 
@@ -29,5 +38,8 @@ Return your analysis in EXACTLY this structure:
 5. IMPROVEMENTS
 - Bullet list of possible solutions or how to improve the situation.
 - Plain language.
+
+DECISION:
+<SAVE_OBSERVATION or NONE>
 
 """
